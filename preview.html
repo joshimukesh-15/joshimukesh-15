@@ -75,7 +75,42 @@
     .card-wrap img {
       max-width: 100%;
       height: auto;
-      border-radius: 20px;
+      border-radius: 16px;
+    }
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      width: 100%;
+    }
+    .showcase-card {
+      background: #080d1a;
+      border: 1px solid #1e293b;
+      border-radius: 16px;
+      overflow: hidden;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.2s ease;
+    }
+    .showcase-card:hover {
+      border-color: #f59e0b;
+    }
+    .showcase-card img {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+    }
+    .showcase-info h4 {
+      font-size: 14px;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .showcase-info p {
+      font-size: 12px;
+      color: #94a3b8;
+      line-height: 1.4;
     }
   </style>
 </head>
@@ -107,7 +142,62 @@
       <img src="./telemetry-dashboard.svg" width="940" alt="Operations Telemetry" />
     </div>
 
-    <!-- 5. Repositories Table -->
+    <!-- 5. Flagship Production System Showcase -->
+    <div class="card-wrap">
+      <img src="./showcase-header.svg" width="940" alt="FlowStock Enterprise Showcase Header" />
+    </div>
+
+    <!-- Flagship Overview Cockpit -->
+    <div class="card-wrap">
+      <a href="https://github.com/joshimukesh-15/FlowStock" target="_blank" style="width: 100%;">
+        <img src="./showcase/flowstock-overview-framed.png" width="940" style="width: 100%;" alt="FlowStock Operations Analytics Cockpit" />
+      </a>
+    </div>
+
+    <!-- 2x2 Showcase Grid -->
+    <div class="showcase-grid">
+      <div class="showcase-card">
+        <a href="https://github.com/joshimukesh-15/FlowStock" target="_blank">
+          <img src="./showcase/flowstock-orders-framed.png" alt="Order Processing" />
+        </a>
+        <div class="showcase-info">
+          <h4>📦 Real-Time Order Processing &amp; Reservation</h4>
+          <p>Automated state machine transitions, SKU reservation guards, and bulk order fulfillment.</p>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <a href="https://github.com/joshimukesh-15/FlowStock" target="_blank">
+          <img src="./showcase/flowstock-invoices-framed.png" alt="GST Tax Invoicing" />
+        </a>
+        <div class="showcase-info">
+          <h4>🧾 Financial GST Invoicing &amp; Tax Ledger</h4>
+          <p>Dynamic HSN/SAC calculation, CGST/SGST ledger postings, and instant PDF issuance.</p>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <a href="https://github.com/joshimukesh-15/FlowStock" target="_blank">
+          <img src="./showcase/flowstock-warehouses-framed.png" alt="Warehouse Management" />
+        </a>
+        <div class="showcase-info">
+          <h4>🏭 Multi-Facility Warehouse &amp; Bin Hierarchy</h4>
+          <p>Aisle/shelf/bin spatial management with capacity alerts and multi-site inventory balancing.</p>
+        </div>
+      </div>
+
+      <div class="showcase-card">
+        <a href="https://github.com/joshimukesh-15/FlowStock" target="_blank">
+          <img src="./showcase/flowstock-shipments-framed.png" alt="Logistics Pipeline" />
+        </a>
+        <div class="showcase-info">
+          <h4>🚚 Multi-Carrier Logistics &amp; Live Tracking</h4>
+          <p>Unified dispatch pipeline with automated AWB generation and webhook tracking telemetry.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Repositories Table -->
     <div>
       <h3 style="font-family: monospace; color: #f59e0b; margin-bottom: 8px;">⚡ // FEATURED PRODUCTION ARCHITECTURES</h3>
       <table>
@@ -154,12 +244,12 @@
       </table>
     </div>
 
-    <!-- 6. Architectural Radar -->
+    <!-- 7. Architectural Radar -->
     <div style="display: flex; justify-content: center;">
       <img src="./competency-radar.svg" width="480" alt="Architectural Radar" />
     </div>
 
-    <!-- 7. Communications Terminal -->
+    <!-- 8. Communications Terminal -->
     <div class="card-wrap">
       <img src="./dispatch-terminal.svg" width="940" alt="Communications Console" />
     </div>

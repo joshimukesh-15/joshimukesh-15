@@ -18,11 +18,65 @@
 <!-- 4. OPERATIONS TELEMETRY & FIELD METRICS -->
 <img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/telemetry-dashboard.svg?v=3.0" width="940" alt="Operations Telemetry & Verified Engineering Metrics" />
 
+<br/><br/>
+
+<!-- 5. PRODUCTION ARCHITECTURE SHOWCASE: FLOWSTOCK ENTERPRISE -->
+<img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/showcase-header.svg?v=1.0" width="940" alt="Production System Showcase — FlowStock Enterprise" />
+
+<br/><br/>
+
+<!-- Flagship Main View: Operations Analytics Cockpit -->
+<a href="https://github.com/joshimukesh-15/FlowStock">
+  <img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/showcase/flowstock-overview-framed.png?v=1.0" width="940" alt="FlowStock Executive Operations Cockpit" />
+</a>
+
+<br/><br/>
+
+<!-- 2x2 Operational Module Matrix -->
+<table border="0" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/joshimukesh-15/FlowStock">
+        <img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/showcase/flowstock-orders-framed.png?v=1.0" width="100%" alt="Real-Time Order Orchestration Cockpit" />
+      </a>
+      <br/>
+      <b>📦 Real-Time Order Processing &amp; Reservation</b><br/>
+      <sub>Automated state machine transitions, SKU reservation guards, and bulk fulfillment.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/joshimukesh-15/FlowStock">
+        <img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/showcase/flowstock-invoices-framed.png?v=1.0" width="100%" alt="Financial GST Invoicing Engine" />
+      </a>
+      <br/>
+      <b>🧾 Financial GST Invoicing &amp; Tax Ledger</b><br/>
+      <sub>Dynamic HSN/SAC calculation, CGST/SGST ledger postings, and instant PDF issuance.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/joshimukesh-15/FlowStock">
+        <img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/showcase/flowstock-warehouses-framed.png?v=1.0" width="100%" alt="Multi-Facility Warehouse Management" />
+      </a>
+      <br/>
+      <b>🏭 Multi-Facility Warehouse &amp; Bin Hierarchy</b><br/>
+      <sub>Aisle/shelf/bin spatial management with capacity alerts and multi-site inventory balancing.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/joshimukesh-15/FlowStock">
+        <img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/showcase/flowstock-shipments-framed.png?v=1.0" width="100%" alt="Multi-Carrier Logistics Orchestration" />
+      </a>
+      <br/>
+      <b>🚚 Multi-Carrier Logistics &amp; Live Tracking</b><br/>
+      <sub>Unified dispatch pipeline with automated AWB generation and webhook tracking telemetry.</sub>
+    </td>
+  </tr>
+</table>
+
 </div>
 
 <br/>
 
-<!-- 5. FLAGSHIP PRODUCTION SYSTEMS & REPOSITORIES -->
+<!-- 6. FEATURED PRODUCTION ARCHITECTURES & REPOSITORIES -->
 ### ⚡ // FEATURED PRODUCTION ARCHITECTURES & SYSTEMS
 
 | System / Repository | Architectural Synopsis & Core Functionality | Primary Tech Stack | Status |
@@ -39,7 +93,7 @@
 
 <br/>
 
-<!-- 6. CODE ACTIVITY & ARCHITECTURAL RADAR -->
+<!-- 7. CODE ACTIVITY & ARCHITECTURAL RADAR -->
 <div align="center">
 
 ### 🏛️ // CODE ACTIVITY & ARCHITECTURAL TOPOLOGY
@@ -60,7 +114,7 @@
 
 <br/>
 
-<!-- 7. DIRECT COMMUNICATIONS TERMINAL -->
+<!-- 8. DIRECT COMMUNICATIONS TERMINAL -->
 <a href="mailto:joshimukesh2005@gmail.com">
   <img src="https://cdn.jsdelivr.net/gh/joshimukesh-15/joshimukesh-15@main/dispatch-terminal.svg?v=3.0" width="940" alt="Direct Communications Console — Click to Email Mukesh" />
 </a>
